@@ -1,0 +1,3 @@
+zaproxy
+streamlit
+python-dotenv
